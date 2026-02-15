@@ -1,0 +1,3440 @@
+{
+  "version": "2.8",
+  "children": [
+    {
+      "type": "frame",
+      "id": "eVzrG",
+      "x": 0,
+      "y": 0,
+      "name": "16 Variations Board",
+      "width": 1880,
+      "fill": "#0A0A0D",
+      "layout": "vertical",
+      "gap": 56,
+      "padding": 40,
+      "children": [
+        {
+          "type": "frame",
+          "id": "mHmna",
+          "name": "1. 할인 강조형",
+          "width": "fill_container",
+          "layout": "vertical",
+          "gap": 16,
+          "children": [
+            {
+              "type": "text",
+              "id": "Qb6J1",
+              "name": "sec1title",
+              "fill": "#FFFFFF",
+              "content": "1. 할인 강조형",
+              "fontFamily": "Pretendard Variable",
+              "fontSize": 34,
+              "fontWeight": "700",
+              "letterSpacing": -0.3
+            },
+            {
+              "type": "frame",
+              "id": "WKHgV",
+              "name": "row1",
+              "width": "fill_container",
+              "gap": 20,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "C4f2K",
+                  "name": "type1_상품형",
+                  "metadata": {
+                    "type": "unsplash",
+                    "username": "badun",
+                    "link": "https://unsplash.com/@badun",
+                    "author": "Anastasiya Badun"
+                  },
+                  "clip": true,
+                  "width": 340,
+                  "height": 340,
+                  "fill": "#ECECEC",
+                  "stroke": {
+                    "thickness": 0
+                  },
+                  "layout": "none",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "ebLZa",
+                      "x": -22,
+                      "y": -8,
+                      "name": "bg_image",
+                      "metadata": {
+                        "type": "unsplash",
+                        "username": "solenfeyissa",
+                        "link": "https://unsplash.com/@solenfeyissa",
+                        "author": "Solen Feyissa"
+                      },
+                      "width": 388,
+                      "height": 350,
+                      "fill": {
+                        "type": "image",
+                        "enabled": true,
+                        "url": "./images/generated-1771136919398.png",
+                        "mode": "fill"
+                      },
+                      "layout": "none"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "uR9YA",
+                      "x": 0,
+                      "y": 0,
+                      "name": "overlay_discount",
+                      "width": 340,
+                      "height": 340,
+                      "layout": "none",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "wzvAX",
+                          "x": 20,
+                          "y": 24,
+                          "name": "headlineD",
+                          "fill": "#111111",
+                          "textGrowth": "fixed-width",
+                          "width": 210,
+                          "content": "23 SPRING\nCOLLECTION",
+                          "lineHeight": 1.03,
+                          "fontFamily": "Pretendard Variable",
+                          "fontSize": 28,
+                          "fontWeight": "700"
+                        },
+                        {
+                          "type": "text",
+                          "id": "l7SmZ",
+                          "x": 20,
+                          "y": 90,
+                          "name": "subD",
+                          "fill": "#242424",
+                          "content": "단 2일간의 혜택",
+                          "fontFamily": "Pretendard Variable",
+                          "fontSize": 18,
+                          "fontWeight": "500"
+                        },
+                        {
+                          "type": "rectangle",
+                          "id": "4ETHZ",
+                          "x": 20,
+                          "y": 300,
+                          "name": "barD",
+                          "fill": "#CBF13D",
+                          "width": 128,
+                          "height": 20
+                        },
+                        {
+                          "type": "text",
+                          "id": "8YkZo",
+                          "x": 34,
+                          "y": 250,
+                          "name": "promoD",
+                          "fill": "#050505",
+                          "content": "30",
+                          "fontFamily": "Pretendard Variable",
+                          "fontSize": 61,
+                          "fontWeight": "800",
+                          "letterSpacing": -0.6
+                        },
+                        {
+                          "type": "text",
+                          "id": "AQRCE",
+                          "x": 256,
+                          "y": 308,
+                          "name": "brandD",
+                          "fill": "#A6A6A6",
+                          "content": "SSF SHOP",
+                          "fontFamily": "Pretendard Variable",
+                          "fontSize": 14,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "text",
+                          "id": "IDEeB",
+                          "x": 16,
+                          "y": 282,
+                          "name": "promoDTilde",
+                          "fill": "#050505",
+                          "content": "~",
+                          "fontFamily": "Pretendard Variable",
+                          "fontSize": 26,
+                          "fontWeight": "700"
+                        },
+                        {
+                          "type": "text",
+                          "id": "0fUIy",
+                          "x": 120,
+                          "y": 281,
+                          "name": "promoDPct",
+                          "fill": "#050505",
+                          "content": "%",
+                          "fontFamily": "Pretendard Variable",
+                          "fontSize": 30,
+                          "fontWeight": "800"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "kIqOD",
+                  "name": "type2_화보형",
+                  "metadata": {
+                    "type": "unsplash",
+                    "username": "visualartery",
+                    "link": "https://unsplash.com/@visualartery",
+                    "author": "Brian Lawson"
+                  },
+                  "clip": true,
+                  "width": 340,
+                  "height": 340,
+                  "fill": "#D9D0C4",
+                  "stroke": {
+                    "thickness": 0
+                  },
+                  "layout": "none",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "sT9sD",
+                      "x": -38,
+                      "y": -6,
+                      "name": "bg_image",
+                      "metadata": {
+                        "type": "unsplash",
+                        "username": "rodsimmer",
+                        "link": "https://unsplash.com/@rodsimmer",
+                        "author": "Rodrigo Sümmer"
+                      },
+                      "width": 430,
+                      "height": 360,
+                      "fill": {
+                        "type": "image",
+                        "enabled": true,
+                        "url": "./images/generated-1771136783371.png",
+                        "mode": "fill"
+                      },
+                      "layout": "none"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "LvsIA",
+                      "x": 0,
+                      "y": 0,
+                      "name": "overlayD2",
+                      "width": 340,
+                      "height": 340,
+                      "layout": "none",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "ceTNU",
+                          "x": 20,
+                          "y": 24,
+                          "name": "headlineD",
+                          "fill": "#111111",
+                          "textGrowth": "fixed-width",
+                          "width": 210,
+                          "content": "미리 만나는 여름\n썸머 에센셜 아이템",
+                          "lineHeight": 1.03,
+                          "fontFamily": "Pretendard Variable",
+                          "fontSize": 28,
+                          "fontWeight": "700"
+                        },
+                        {
+                          "type": "text",
+                          "id": "jSTqq",
+                          "x": 20,
+                          "y": 90,
+                          "name": "subD",
+                          "fill": "#242424",
+                          "content": "단 2일간의 혜택",
+                          "fontFamily": "Pretendard Variable",
+                          "fontSize": 18,
+                          "fontWeight": "500"
+                        },
+                        {
+                          "type": "rectangle",
+                          "id": "ZhwDq",
+                          "x": 20,
+                          "y": 300,
+                          "name": "barD",
+                          "fill": "#CBF13D",
+                          "width": 128,
+                          "height": 20
+                        },
+                        {
+                          "type": "text",
+                          "id": "taWNp",
+                          "x": 34,
+                          "y": 250,
+                          "name": "promoD",
+                          "fill": "#050505",
+                          "content": "30",
+                          "fontFamily": "Pretendard Variable",
+                          "fontSize": 61,
+                          "fontWeight": "800",
+                          "letterSpacing": -0.6
+                        },
+                        {
+                          "type": "text",
+                          "id": "kVFAG",
+                          "x": 256,
+                          "y": 308,
+                          "name": "brandD",
+                          "fill": "#A6A6A6",
+                          "content": "SSF SHOP",
+                          "fontFamily": "Pretendard Variable",
+                          "fontSize": 14,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "text",
+                          "id": "f2iya",
+                          "x": 16,
+                          "y": 282,
+                          "name": "promoDTilde",
+                          "fill": "#050505",
+                          "content": "~",
+                          "fontFamily": "Pretendard Variable",
+                          "fontSize": 26,
+                          "fontWeight": "700"
+                        },
+                        {
+                          "type": "text",
+                          "id": "4RycE",
+                          "x": 120,
+                          "y": 281,
+                          "name": "promoDPct",
+                          "fill": "#050505",
+                          "content": "%",
+                          "fontFamily": "Pretendard Variable",
+                          "fontSize": 30,
+                          "fontWeight": "800"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "EJ2XV",
+                  "name": "type3_이미지삽입형_1",
+                  "metadata": {
+                    "type": "unsplash",
+                    "username": "irisavi",
+                    "link": "https://unsplash.com/@irisavi",
+                    "author": "IRIS AVI"
+                  },
+                  "clip": true,
+                  "width": 340,
+                  "height": 340,
+                  "fill": "#FFFFFF",
+                  "stroke": {
+                    "thickness": 0
+                  },
+                  "layout": "none",
+                  "children": [
+                    {
+                      "type": "rectangle",
+                      "id": "36fy1",
+                      "x": 0,
+                      "y": 0,
+                      "name": "pane31",
+                      "fill": "#FFFFFF",
+                      "width": 340,
+                      "height": 340
+                    },
+                    {
+                      "type": "frame",
+                      "id": "6mGoT",
+                      "x": 60,
+                      "y": 52,
+                      "name": "bg_image",
+                      "metadata": {
+                        "type": "unsplash",
+                        "username": "pedram_sedghi",
+                        "link": "https://unsplash.com/@pedram_sedghi",
+                        "author": "pedram sedghi"
+                      },
+                      "width": 280,
+                      "height": 292,
+                      "fill": {
+                        "type": "image",
+                        "enabled": true,
+                        "url": "./images/generated-1771136803727.png",
+                        "mode": "fill"
+                      },
+                      "cornerRadius": [
+                        84,
+                        0,
+                        0,
+                        0
+                      ],
+                      "layout": "none"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "soFqM",
+                      "x": 0,
+                      "y": 0,
+                      "name": "overlayD3",
+                      "width": 340,
+                      "height": 340,
+                      "layout": "none",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "OJC4H",
+                          "x": 20,
+                          "y": 24,
+                          "name": "headlineD",
+                          "fill": "#111111",
+                          "textGrowth": "fixed-width",
+                          "width": 210,
+                          "content": "23 SPRING\nCOLLECTION",
+                          "lineHeight": 1.03,
+                          "fontFamily": "Pretendard Variable",
+                          "fontSize": 28,
+                          "fontWeight": "700"
+                        },
+                        {
+                          "type": "text",
+                          "id": "5PiAc",
+                          "x": 20,
+                          "y": 90,
+                          "name": "subD",
+                          "fill": "#242424",
+                          "content": "단 2일간의 혜택",
+                          "fontFamily": "Pretendard Variable",
+                          "fontSize": 18,
+                          "fontWeight": "500"
+                        },
+                        {
+                          "type": "rectangle",
+                          "id": "bvji3",
+                          "x": 20,
+                          "y": 300,
+                          "name": "barD",
+                          "fill": "#CBF13D",
+                          "width": 128,
+                          "height": 20
+                        },
+                        {
+                          "type": "text",
+                          "id": "il2eS",
+                          "x": 34,
+                          "y": 250,
+                          "name": "promoD",
+                          "fill": "#050505",
+                          "content": "30",
+                          "fontFamily": "Pretendard Variable",
+                          "fontSize": 61,
+                          "fontWeight": "800",
+                          "letterSpacing": -0.6
+                        },
+                        {
+                          "type": "text",
+                          "id": "sBcvZ",
+                          "x": 256,
+                          "y": 308,
+                          "name": "brandD",
+                          "fill": "#A6A6A6",
+                          "content": "SSF SHOP",
+                          "fontFamily": "Pretendard Variable",
+                          "fontSize": 14,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "text",
+                          "id": "Avg1q",
+                          "x": 16,
+                          "y": 282,
+                          "name": "promoDTilde",
+                          "fill": "#050505",
+                          "content": "~",
+                          "fontFamily": "Pretendard Variable",
+                          "fontSize": 26,
+                          "fontWeight": "700"
+                        },
+                        {
+                          "type": "text",
+                          "id": "fA1Qn",
+                          "x": 120,
+                          "y": 281,
+                          "name": "promoDPct",
+                          "fill": "#050505",
+                          "content": "%",
+                          "fontFamily": "Pretendard Variable",
+                          "fontSize": 30,
+                          "fontWeight": "800"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "0co2x",
+                  "name": "type3_이미지삽입형_2",
+                  "metadata": {
+                    "type": "unsplash",
+                    "username": "mediamodifier",
+                    "link": "https://unsplash.com/@mediamodifier",
+                    "author": "Mediamodifier"
+                  },
+                  "clip": true,
+                  "width": 340,
+                  "height": 340,
+                  "fill": "#FFFFFF",
+                  "stroke": {
+                    "thickness": 0
+                  },
+                  "layout": "none",
+                  "children": [
+                    {
+                      "type": "rectangle",
+                      "id": "cU665",
+                      "x": 0,
+                      "y": 0,
+                      "name": "pane41",
+                      "fill": "#FFFFFF",
+                      "width": 340,
+                      "height": 340
+                    },
+                    {
+                      "type": "frame",
+                      "id": "Mbx5N",
+                      "x": 45,
+                      "y": 50,
+                      "name": "bg_image",
+                      "metadata": {
+                        "type": "unsplash",
+                        "username": "a_golzar",
+                        "link": "https://unsplash.com/@a_golzar",
+                        "author": "Bardia Golzar"
+                      },
+                      "width": 295,
+                      "height": 300,
+                      "fill": {
+                        "type": "image",
+                        "enabled": true,
+                        "url": "./images/generated-1771136810645.png",
+                        "mode": "fill"
+                      },
+                      "layout": "none"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "xVF7p",
+                      "x": 0,
+                      "y": 0,
+                      "name": "overlayD4",
+                      "width": 340,
+                      "height": 340,
+                      "layout": "none",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "ZwqYq",
+                          "x": 20,
+                          "y": 24,
+                          "name": "headlineD",
+                          "fill": "#111111",
+                          "textGrowth": "fixed-width",
+                          "width": 210,
+                          "content": "23 SUMMER\nCOLLECTION",
+                          "lineHeight": 1.03,
+                          "fontFamily": "Pretendard Variable",
+                          "fontSize": 28,
+                          "fontWeight": "700"
+                        },
+                        {
+                          "type": "text",
+                          "id": "xRhs3",
+                          "x": 20,
+                          "y": 90,
+                          "name": "subD",
+                          "fill": "#242424",
+                          "content": "단 2일간의 혜택",
+                          "fontFamily": "Pretendard Variable",
+                          "fontSize": 18,
+                          "fontWeight": "500"
+                        },
+                        {
+                          "type": "rectangle",
+                          "id": "ZrGjz",
+                          "x": 20,
+                          "y": 300,
+                          "name": "barD",
+                          "fill": "#CBF13D",
+                          "width": 128,
+                          "height": 20
+                        },
+                        {
+                          "type": "text",
+                          "id": "NDnVE",
+                          "x": 34,
+                          "y": 250,
+                          "name": "promoD",
+                          "fill": "#050505",
+                          "content": "30",
+                          "fontFamily": "Pretendard Variable",
+                          "fontSize": 61,
+                          "fontWeight": "800",
+                          "letterSpacing": -0.6
+                        },
+                        {
+                          "type": "text",
+                          "id": "JWZfQ",
+                          "x": 256,
+                          "y": 308,
+                          "name": "brandD",
+                          "fill": "#A6A6A6",
+                          "content": "SSF SHOP",
+                          "fontFamily": "Pretendard Variable",
+                          "fontSize": 14,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "text",
+                          "id": "v3f3V",
+                          "x": 16,
+                          "y": 282,
+                          "name": "promoDTilde",
+                          "fill": "#050505",
+                          "content": "~",
+                          "fontFamily": "Pretendard Variable",
+                          "fontSize": 26,
+                          "fontWeight": "700"
+                        },
+                        {
+                          "type": "text",
+                          "id": "xN4xs",
+                          "x": 120,
+                          "y": 281,
+                          "name": "promoDPct",
+                          "fill": "#050505",
+                          "content": "%",
+                          "fontFamily": "Pretendard Variable",
+                          "fontSize": 30,
+                          "fontWeight": "800"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "asFiX",
+                  "name": "type3_이미지삽입형_3",
+                  "metadata": {
+                    "type": "unsplash",
+                    "username": "raymondpetrik",
+                    "link": "https://unsplash.com/@raymondpetrik",
+                    "author": "Raymond Petrik"
+                  },
+                  "clip": true,
+                  "width": 340,
+                  "height": 340,
+                  "fill": "#FFFFFF",
+                  "stroke": {
+                    "thickness": 0
+                  },
+                  "layout": "none",
+                  "children": [
+                    {
+                      "type": "rectangle",
+                      "id": "1wDM1",
+                      "x": 0,
+                      "y": 0,
+                      "name": "leftPane3",
+                      "fill": "#FFFFFF",
+                      "width": 340,
+                      "height": 340
+                    },
+                    {
+                      "type": "frame",
+                      "id": "4gTNy",
+                      "x": 67,
+                      "y": 52,
+                      "name": "bg_image",
+                      "metadata": {
+                        "type": "unsplash",
+                        "username": "jannerboy62",
+                        "link": "https://unsplash.com/@jannerboy62",
+                        "author": "Nick Fewings"
+                      },
+                      "width": 273,
+                      "height": 288,
+                      "fill": {
+                        "type": "image",
+                        "enabled": true,
+                        "url": "./images/generated-1771136929644.png",
+                        "mode": "fill"
+                      },
+                      "cornerRadius": [
+                        170,
+                        170,
+                        0,
+                        0
+                      ],
+                      "layout": "none"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "9PiX0",
+                      "x": 0,
+                      "y": 0,
+                      "name": "overlayD5",
+                      "width": 340,
+                      "height": 340,
+                      "layout": "none",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "NvgXi",
+                          "x": 20,
+                          "y": 24,
+                          "name": "headlineD",
+                          "fill": "#111111",
+                          "textGrowth": "fixed-width",
+                          "width": 210,
+                          "content": "23 SUMMER\nCOLLECTION",
+                          "lineHeight": 1.03,
+                          "fontFamily": "Pretendard Variable",
+                          "fontSize": 28,
+                          "fontWeight": "700"
+                        },
+                        {
+                          "type": "text",
+                          "id": "IBdVz",
+                          "x": 20,
+                          "y": 90,
+                          "name": "subD",
+                          "fill": "#242424",
+                          "content": "단 2일간의 혜택",
+                          "fontFamily": "Pretendard Variable",
+                          "fontSize": 18,
+                          "fontWeight": "500"
+                        },
+                        {
+                          "type": "rectangle",
+                          "id": "4ftjX",
+                          "x": 20,
+                          "y": 300,
+                          "name": "barD",
+                          "fill": "#CBF13D",
+                          "width": 128,
+                          "height": 20
+                        },
+                        {
+                          "type": "text",
+                          "id": "HXUx6",
+                          "x": 34,
+                          "y": 250,
+                          "name": "promoD",
+                          "fill": "#050505",
+                          "content": "30",
+                          "fontFamily": "Pretendard Variable",
+                          "fontSize": 61,
+                          "fontWeight": "800",
+                          "letterSpacing": -0.6
+                        },
+                        {
+                          "type": "text",
+                          "id": "4aHKb",
+                          "x": 256,
+                          "y": 308,
+                          "name": "brandD",
+                          "fill": "#A6A6A6",
+                          "content": "SSF SHOP",
+                          "fontFamily": "Pretendard Variable",
+                          "fontSize": 14,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "text",
+                          "id": "4bajG",
+                          "x": 16,
+                          "y": 282,
+                          "name": "promoDTilde",
+                          "fill": "#050505",
+                          "content": "~",
+                          "fontFamily": "Pretendard Variable",
+                          "fontSize": 26,
+                          "fontWeight": "700"
+                        },
+                        {
+                          "type": "text",
+                          "id": "3TsrZ",
+                          "x": 120,
+                          "y": 281,
+                          "name": "promoDPct",
+                          "fill": "#050505",
+                          "content": "%",
+                          "fontFamily": "Pretendard Variable",
+                          "fontSize": 30,
+                          "fontWeight": "800"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "eN05K",
+          "name": "2. 가격 강조형",
+          "width": "fill_container",
+          "layout": "vertical",
+          "gap": 16,
+          "children": [
+            {
+              "type": "text",
+              "id": "Vw1Wi",
+              "name": "sec2title",
+              "fill": "#FFFFFF",
+              "content": "2. 가격 강조형",
+              "fontFamily": "Pretendard Variable",
+              "fontSize": 52,
+              "fontWeight": "700",
+              "letterSpacing": -0.4
+            },
+            {
+              "type": "frame",
+              "id": "2MXSS",
+              "name": "row2",
+              "gap": 40,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "Lux1n",
+                  "name": "col_type1",
+                  "width": 340,
+                  "layout": "vertical",
+                  "gap": 10,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "ZazCH",
+                      "name": "label1",
+                      "fill": "#FFFFFF",
+                      "content": "type.1 상품형",
+                      "fontFamily": "Pretendard Variable",
+                      "fontSize": 22,
+                      "fontWeight": "500",
+                      "letterSpacing": -0.2
+                    },
+                    {
+                      "type": "frame",
+                      "id": "wTnIg",
+                      "name": "type1_상품형_price",
+                      "metadata": {
+                        "type": "unsplash",
+                        "username": "arjun_mj",
+                        "link": "https://unsplash.com/@arjun_mj",
+                        "author": "Arjun MJ"
+                      },
+                      "clip": true,
+                      "width": 340,
+                      "height": 340,
+                      "fill": "#ECECEC",
+                      "stroke": {
+                        "thickness": 1,
+                        "fill": "#1C1C1C"
+                      },
+                      "layout": "none",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "OcNpZ",
+                          "x": 0,
+                          "y": 0,
+                          "name": "bg_image",
+                          "metadata": {
+                            "type": "unsplash",
+                            "username": "tog_photography",
+                            "link": "https://unsplash.com/@tog_photography",
+                            "author": "Thomas-Olivier Guimond"
+                          },
+                          "width": 340,
+                          "height": 340,
+                          "fill": {
+                            "type": "image",
+                            "enabled": true,
+                            "url": "./images/generated-1771135578373.png",
+                            "mode": "fill"
+                          },
+                          "stroke": {
+                            "thickness": {
+                              "top": 1,
+                              "left": 1
+                            },
+                            "fill": "#D8D8D8"
+                          },
+                          "layout": "none"
+                        },
+                        {
+                          "type": "frame",
+                          "id": "6nOah",
+                          "x": 0,
+                          "y": 0,
+                          "name": "overlay_price",
+                          "width": 340,
+                          "height": 340,
+                          "layout": "none",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "dEoVV",
+                              "x": 20,
+                              "y": 18,
+                              "name": "headlineP",
+                              "fill": "#111111",
+                              "textGrowth": "fixed-width",
+                              "width": 190,
+                              "content": "23 SUMMER\nCOLLECTION",
+                              "lineHeight": 1.08,
+                              "fontFamily": "Pretendard Variable",
+                              "fontSize": 24,
+                              "fontWeight": "700"
+                            },
+                            {
+                              "type": "text",
+                              "id": "CJ5eB",
+                              "x": 20,
+                              "y": 78,
+                              "name": "subP",
+                              "fill": "#242424",
+                              "content": "단 2일간의 혜택",
+                              "fontFamily": "Pretendard Variable",
+                              "fontSize": 18,
+                              "fontWeight": "500"
+                            },
+                            {
+                              "type": "text",
+                              "id": "mJyGG",
+                              "x": 20,
+                              "y": 254,
+                              "name": "oldP",
+                              "fill": "#8A8A8A",
+                              "content": "199,000원",
+                              "fontFamily": "Pretendard Variable",
+                              "fontSize": 14,
+                              "fontWeight": "500",
+                              "letterSpacing": -0.2
+                            },
+                            {
+                              "type": "rectangle",
+                              "id": "Xu0a4",
+                              "x": 20,
+                              "y": 302,
+                              "name": "barP",
+                              "fill": "#CBF13D",
+                              "width": 160,
+                              "height": 16
+                            },
+                            {
+                              "type": "text",
+                              "id": "Ug8ls",
+                              "x": 20,
+                              "y": 272,
+                              "name": "newP",
+                              "fill": "#111111",
+                              "content": "79,000원",
+                              "lineHeight": 0.98,
+                              "fontFamily": "Pretendard Variable",
+                              "fontSize": 46,
+                              "fontWeight": "800",
+                              "letterSpacing": -0.8
+                            },
+                            {
+                              "type": "text",
+                              "id": "1oEPg",
+                              "x": 258,
+                              "y": 309,
+                              "name": "brandP",
+                              "fill": "#A7A7A7",
+                              "content": "SSF SHOP",
+                              "fontFamily": "Pretendard Variable",
+                              "fontSize": 16,
+                              "fontWeight": "normal"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "UKuSj",
+                  "name": "col_type2",
+                  "width": 340,
+                  "layout": "vertical",
+                  "gap": 10,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "bgtYV",
+                      "name": "label2",
+                      "fill": "#FFFFFF",
+                      "content": "type.2 화보형",
+                      "fontFamily": "Pretendard Variable",
+                      "fontSize": 22,
+                      "fontWeight": "500",
+                      "letterSpacing": -0.2
+                    },
+                    {
+                      "type": "frame",
+                      "id": "ePZPv",
+                      "name": "type2_화보형_price",
+                      "metadata": {
+                        "type": "unsplash",
+                        "username": "itssarahkhan",
+                        "link": "https://unsplash.com/@itssarahkhan",
+                        "author": "Sarah khan"
+                      },
+                      "clip": true,
+                      "width": 340,
+                      "height": 340,
+                      "fill": "#C4B39B",
+                      "stroke": {
+                        "thickness": 1,
+                        "fill": "#1C1C1C"
+                      },
+                      "layout": "none",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "2DMnR",
+                          "x": 0,
+                          "y": 0,
+                          "name": "bg_image",
+                          "metadata": {
+                            "type": "unsplash",
+                            "username": "mebradus",
+                            "link": "https://unsplash.com/@mebradus",
+                            "author": "M. Brauer"
+                          },
+                          "width": 340,
+                          "height": 340,
+                          "fill": {
+                            "type": "image",
+                            "enabled": true,
+                            "url": "./images/generated-1771135585264.png",
+                            "mode": "fill"
+                          },
+                          "stroke": {
+                            "thickness": {
+                              "top": 1,
+                              "left": 1
+                            },
+                            "fill": "#D8D8D8"
+                          },
+                          "layout": "none"
+                        },
+                        {
+                          "type": "frame",
+                          "id": "cilw6",
+                          "x": 0,
+                          "y": 0,
+                          "name": "overlayP2",
+                          "width": 340,
+                          "height": 340,
+                          "layout": "none",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "EGrVD",
+                              "x": 20,
+                              "y": 18,
+                              "name": "headlineP",
+                              "fill": "#111111",
+                              "textGrowth": "fixed-width",
+                              "width": 190,
+                              "content": "미리 만나는 여름\n썸머 에센셜 아이템",
+                              "lineHeight": 1.08,
+                              "fontFamily": "Pretendard Variable",
+                              "fontSize": 24,
+                              "fontWeight": "700"
+                            },
+                            {
+                              "type": "text",
+                              "id": "FKrTG",
+                              "x": 20,
+                              "y": 78,
+                              "name": "subP",
+                              "fill": "#242424",
+                              "content": "단 2일간의 혜택",
+                              "fontFamily": "Pretendard Variable",
+                              "fontSize": 18,
+                              "fontWeight": "500"
+                            },
+                            {
+                              "type": "text",
+                              "id": "Y7lwk",
+                              "x": 20,
+                              "y": 254,
+                              "name": "oldP",
+                              "fill": "#8A8A8A",
+                              "stroke": {
+                                "align": "inside",
+                                "thickness": 1,
+                                "fill": "#000000ff"
+                              },
+                              "content": "199,000원",
+                              "fontFamily": "Pretendard Variable",
+                              "fontSize": 14,
+                              "fontWeight": "500",
+                              "letterSpacing": -0.2
+                            },
+                            {
+                              "type": "text",
+                              "id": "D5UVh",
+                              "x": 20,
+                              "y": 272,
+                              "name": "newP",
+                              "fill": "#111111",
+                              "content": "79,000원",
+                              "lineHeight": 0.98,
+                              "fontFamily": "Pretendard Variable",
+                              "fontSize": 46,
+                              "fontWeight": "800",
+                              "letterSpacing": -0.8
+                            },
+                            {
+                              "type": "rectangle",
+                              "id": "3KSMA",
+                              "x": 20,
+                              "y": 302,
+                              "name": "barP",
+                              "enabled": false,
+                              "fill": "#FFFFFF00",
+                              "width": 160,
+                              "height": 16
+                            },
+                            {
+                              "type": "text",
+                              "id": "ZxZQJ",
+                              "x": 258,
+                              "y": 309,
+                              "name": "brandP",
+                              "fill": "#A7A7A7",
+                              "content": "SSF SHOP",
+                              "fontFamily": "Pretendard Variable",
+                              "fontSize": 16,
+                              "fontWeight": "normal"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "svvRW",
+                  "name": "col_type3",
+                  "width": 340,
+                  "layout": "vertical",
+                  "gap": 10,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "ADKms",
+                      "name": "label3",
+                      "fill": "#FFFFFF",
+                      "content": "type.3 이미지삽입형",
+                      "fontFamily": "Pretendard Variable",
+                      "fontSize": 22,
+                      "fontWeight": "500",
+                      "letterSpacing": -0.2
+                    },
+                    {
+                      "type": "frame",
+                      "id": "gCI1D",
+                      "name": "type3_이미지삽입형_price",
+                      "metadata": {
+                        "type": "unsplash",
+                        "username": "irisavi",
+                        "link": "https://unsplash.com/@irisavi",
+                        "author": "IRIS AVI"
+                      },
+                      "clip": true,
+                      "width": 340,
+                      "height": 340,
+                      "fill": "#ECECEC",
+                      "stroke": {
+                        "thickness": 1,
+                        "fill": "#1C1C1C"
+                      },
+                      "layout": "none",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "ylcDD",
+                          "x": 90,
+                          "y": 86,
+                          "name": "bg_image",
+                          "metadata": {
+                            "type": "unsplash",
+                            "username": "1millikarat",
+                            "link": "https://unsplash.com/@1millikarat",
+                            "author": "1MilliKarat"
+                          },
+                          "clip": true,
+                          "width": 274,
+                          "height": 276,
+                          "fill": {
+                            "type": "image",
+                            "enabled": true,
+                            "url": "./images/generated-1771136803727.png",
+                            "mode": "fill"
+                          },
+                          "cornerRadius": [
+                            138,
+                            0,
+                            0,
+                            0
+                          ],
+                          "stroke": {
+                            "thickness": {
+                              "top": 1,
+                              "left": 1
+                            },
+                            "fill": "#D5DAE2"
+                          },
+                          "layout": "none"
+                        },
+                        {
+                          "type": "frame",
+                          "id": "obieA",
+                          "x": 0,
+                          "y": 0,
+                          "name": "overlayP3",
+                          "width": 340,
+                          "height": 340,
+                          "layout": "none",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "HmhMP",
+                              "x": 20,
+                              "y": 18,
+                              "name": "headlineP",
+                              "fill": "#111111",
+                              "textGrowth": "fixed-width",
+                              "width": 300,
+                              "content": "23 SUMMER\nCOLLECTION",
+                              "lineHeight": 1.08,
+                              "textAlign": "center",
+                              "fontFamily": "Pretendard Variable",
+                              "fontSize": 24,
+                              "fontWeight": "700",
+                              "letterSpacing": -0.2
+                            },
+                            {
+                              "type": "text",
+                              "id": "oAEnw",
+                              "x": 20,
+                              "y": 78,
+                              "name": "subP",
+                              "fill": "#242424",
+                              "textGrowth": "fixed-width",
+                              "width": 300,
+                              "content": "단 2일간의 혜택",
+                              "textAlign": "center",
+                              "fontFamily": "Pretendard Variable",
+                              "fontSize": 18,
+                              "fontWeight": "500",
+                              "letterSpacing": -0.1
+                            }
+                          ]
+                        },
+                        {
+                          "type": "ellipse",
+                          "id": "VJUck",
+                          "x": 20,
+                          "y": 186,
+                          "name": "priceBadge",
+                          "fill": "#F7F7F7",
+                          "width": 122,
+                          "height": 122,
+                          "stroke": {
+                            "thickness": 1,
+                            "fill": "#C9C9C9"
+                          }
+                        },
+                        {
+                          "type": "text",
+                          "id": "B5g7l",
+                          "x": 20,
+                          "y": 248,
+                          "name": "badgePrice",
+                          "fill": "#111111",
+                          "textGrowth": "fixed-width",
+                          "width": 122,
+                          "content": "79,000원",
+                          "lineHeight": 0.98,
+                          "textAlign": "center",
+                          "fontFamily": "Pretendard Variable",
+                          "fontSize": 18,
+                          "fontWeight": "800",
+                          "letterSpacing": -0.4
+                        },
+                        {
+                          "type": "text",
+                          "id": "8F4gw",
+                          "x": 20,
+                          "y": 228,
+                          "name": "badgeOld",
+                          "fill": "#8A8A8A",
+                          "textGrowth": "fixed-width",
+                          "width": 122,
+                          "content": "199,000원",
+                          "textAlign": "center",
+                          "fontFamily": "Pretendard Variable",
+                          "fontSize": 13,
+                          "fontWeight": "500",
+                          "letterSpacing": -0.2
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "2PyvX",
+          "name": "3. 문구 강조형",
+          "width": "fill_container",
+          "layout": "vertical",
+          "gap": 16,
+          "children": [
+            {
+              "type": "text",
+              "id": "zZi92",
+              "name": "sec3title",
+              "fill": "#FFFFFF",
+              "content": "3. 문구 강조형",
+              "fontFamily": "Pretendard Variable",
+              "fontSize": 34,
+              "fontWeight": "700"
+            },
+            {
+              "type": "frame",
+              "id": "V7skd",
+              "name": "row3",
+              "width": "fill_container",
+              "gap": 20,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "iPZ4m",
+                  "name": "col1",
+                  "width": 340,
+                  "layout": "vertical",
+                  "gap": 8,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "kPVtX",
+                      "name": "lbl1",
+                      "fill": "#999999",
+                      "content": "type.1 상품형",
+                      "fontFamily": "Pretendard Variable",
+                      "fontSize": 13,
+                      "fontWeight": "normal"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "08p2W",
+                      "name": "type1_상품형_copy",
+                      "metadata": {
+                        "type": "unsplash",
+                        "username": "casey_hubbart",
+                        "link": "https://unsplash.com/@casey_hubbart",
+                        "author": "Case Hubbart"
+                      },
+                      "clip": true,
+                      "width": 340,
+                      "height": 340,
+                      "fill": "#ECECEC",
+                      "stroke": {
+                        "thickness": 1,
+                        "fill": "#1C1C1C"
+                      },
+                      "layout": "none",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "C75Qv",
+                          "x": 0,
+                          "y": 0,
+                          "name": "bg_image",
+                          "metadata": {
+                            "type": "unsplash",
+                            "username": "jamopho",
+                            "link": "https://unsplash.com/@jamopho",
+                            "author": "Mister B."
+                          },
+                          "width": 340,
+                          "height": 340,
+                          "fill": {
+                            "type": "image",
+                            "enabled": true,
+                            "url": "https://images.unsplash.com/photo-1577876241995-0c9b4f94d052?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4NDM0ODN8MHwxfHJhbmRvbXx8fHx8fHx8fDE3NzExMzM3NzF8&ixlib=rb-4.1.0&q=80&w=1080",
+                            "mode": "fill"
+                          },
+                          "layout": "none"
+                        },
+                        {
+                          "type": "frame",
+                          "id": "0JlV4",
+                          "x": 0,
+                          "y": 0,
+                          "name": "overlay_copy",
+                          "width": 340,
+                          "height": 340,
+                          "layout": "none",
+                          "children": [
+                            {
+                              "type": "rectangle",
+                              "id": "4sUXH",
+                              "x": 0,
+                              "y": 0,
+                              "name": "topC",
+                              "fill": "#F4F4F4",
+                              "width": 340,
+                              "height": 26,
+                              "stroke": {
+                                "thickness": {
+                                  "bottom": 1
+                                },
+                                "fill": "#C8C8C8"
+                              }
+                            },
+                            {
+                              "type": "text",
+                              "id": "7P6mI",
+                              "x": 140,
+                              "y": 5,
+                              "name": "brandTopC",
+                              "fill": "#444444",
+                              "content": "SSF SHOP",
+                              "fontFamily": "Pretendard Variable",
+                              "fontSize": 13,
+                              "fontWeight": "normal"
+                            },
+                            {
+                              "type": "rectangle",
+                              "id": "5SVZ7",
+                              "x": 0,
+                              "y": 232,
+                              "name": "bottomPanelC",
+                              "fill": "#EFEFEF",
+                              "width": 340,
+                              "height": 108,
+                              "stroke": {
+                                "thickness": {
+                                  "top": 1
+                                },
+                                "fill": "#C8C8C8"
+                              }
+                            },
+                            {
+                              "type": "text",
+                              "id": "EqMGu",
+                              "x": 80,
+                              "y": 247,
+                              "name": "headlineC",
+                              "fill": "#111111",
+                              "textGrowth": "fixed-width",
+                              "width": 180,
+                              "content": "23 SPRING\nCOLLECTION",
+                              "lineHeight": 1.08,
+                              "textAlign": "center",
+                              "fontFamily": "Pretendard Variable",
+                              "fontSize": 24,
+                              "fontWeight": "700"
+                            },
+                            {
+                              "type": "text",
+                              "id": "mlEu5",
+                              "x": 123,
+                              "y": 307,
+                              "name": "subC",
+                              "fill": "#3D3D3D",
+                              "content": "단 2일간의 혜택",
+                              "fontFamily": "Pretendard Variable",
+                              "fontSize": 16,
+                              "fontWeight": "normal"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "Q38O3",
+                  "name": "col2",
+                  "width": 340,
+                  "layout": "vertical",
+                  "gap": 8,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "Zrcqc",
+                      "name": "lbl2",
+                      "fill": "#999999",
+                      "content": "type.2 화보형_2",
+                      "fontFamily": "Pretendard Variable",
+                      "fontSize": 13,
+                      "fontWeight": "normal"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "sli0R",
+                      "name": "type2_화보형_copy",
+                      "metadata": {
+                        "type": "unsplash",
+                        "username": "gullin_omer",
+                        "link": "https://unsplash.com/@gullin_omer",
+                        "author": "Gylain Omer"
+                      },
+                      "clip": true,
+                      "width": 340,
+                      "height": 340,
+                      "fill": "#BDAA92",
+                      "stroke": {
+                        "thickness": 1,
+                        "fill": "#1C1C1C"
+                      },
+                      "layout": "none",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "FUvYN",
+                          "x": 0,
+                          "y": 0,
+                          "name": "bg_image",
+                          "metadata": {
+                            "type": "unsplash",
+                            "username": "visualartery",
+                            "link": "https://unsplash.com/@visualartery",
+                            "author": "Brian Lawson"
+                          },
+                          "width": 340,
+                          "height": 340,
+                          "fill": {
+                            "type": "image",
+                            "enabled": true,
+                            "url": "https://images.unsplash.com/photo-1617726340752-2e953df8c7dc?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4NDM0ODN8MHwxfHJhbmRvbXx8fHx8fHx8fDE3NzExMzM3OTV8&ixlib=rb-4.1.0&q=80&w=1080",
+                            "mode": "fill"
+                          },
+                          "layout": "none"
+                        },
+                        {
+                          "type": "frame",
+                          "id": "Z7hBn",
+                          "x": 0,
+                          "y": 0,
+                          "name": "overlayC2",
+                          "width": 340,
+                          "height": 340,
+                          "layout": "none",
+                          "children": [
+                            {
+                              "type": "rectangle",
+                              "id": "CNqOM",
+                              "x": 0,
+                              "y": 0,
+                              "name": "topC",
+                              "fill": "#FFFFFF00",
+                              "width": 340,
+                              "height": 26,
+                              "stroke": {
+                                "thickness": 0
+                              }
+                            },
+                            {
+                              "type": "text",
+                              "id": "AX1sA",
+                              "x": 140,
+                              "y": 5,
+                              "name": "brandTopC",
+                              "fill": "#FFFFFF",
+                              "content": "SSF SHOP",
+                              "fontFamily": "Pretendard Variable",
+                              "fontSize": 13,
+                              "fontWeight": "normal"
+                            },
+                            {
+                              "type": "rectangle",
+                              "id": "3YwHS",
+                              "x": 0,
+                              "y": 232,
+                              "name": "bottomPanelC",
+                              "fill": "#00000073",
+                              "width": 340,
+                              "height": 108,
+                              "stroke": {
+                                "thickness": {
+                                  "top": 1
+                                },
+                                "fill": "#C8C8C8"
+                              }
+                            },
+                            {
+                              "type": "text",
+                              "id": "39PkJ",
+                              "x": 64,
+                              "y": 248,
+                              "name": "headlineC",
+                              "fill": "#FFFFFF",
+                              "textGrowth": "fixed-width",
+                              "width": 212,
+                              "content": "소중한 사람을 위한\n부담없는 선물",
+                              "lineHeight": 1.1,
+                              "textAlign": "center",
+                              "fontFamily": "Pretendard Variable",
+                              "fontSize": 24,
+                              "fontWeight": "700"
+                            },
+                            {
+                              "type": "text",
+                              "id": "T9qk2",
+                              "x": 123,
+                              "y": 309,
+                              "name": "subC",
+                              "fill": "#F1F1F1",
+                              "content": "단 2일간의 혜택",
+                              "fontFamily": "Pretendard Variable",
+                              "fontSize": 16,
+                              "fontWeight": "normal"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "m6rPz",
+                  "name": "col3",
+                  "width": 340,
+                  "layout": "vertical",
+                  "gap": 8,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "8TIOA",
+                      "name": "lbl3",
+                      "fill": "#999999",
+                      "content": "type.3_이미지삽입형_1",
+                      "fontFamily": "Pretendard Variable",
+                      "fontSize": 13,
+                      "fontWeight": "normal"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "1DB9N",
+                      "name": "type3_이미지삽입형_문구1",
+                      "metadata": {
+                        "type": "unsplash",
+                        "username": "tinywor1d",
+                        "link": "https://unsplash.com/@tinywor1d",
+                        "author": "Pradeep Ranjan"
+                      },
+                      "clip": true,
+                      "width": 340,
+                      "height": 340,
+                      "fill": "#CCD3DB",
+                      "stroke": {
+                        "thickness": 1,
+                        "fill": "#B7B7B7"
+                      },
+                      "layout": "none",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "jVd04",
+                          "x": 24,
+                          "y": 102,
+                          "name": "bg_image",
+                          "metadata": {
+                            "type": "unsplash",
+                            "username": "isaacquesada",
+                            "link": "https://unsplash.com/@isaacquesada",
+                            "author": "Isaac Quesada"
+                          },
+                          "width": 292,
+                          "height": 238,
+                          "fill": {
+                            "type": "image",
+                            "enabled": true,
+                            "url": "https://images.unsplash.com/photo-1583477882396-b3712745d1ce?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4NDM0ODN8MHwxfHJhbmRvbXx8fHx8fHx8fDE3NzExMzM3OTZ8&ixlib=rb-4.1.0&q=80&w=1080",
+                            "mode": "fill"
+                          },
+                          "cornerRadius": [
+                            136,
+                            136,
+                            0,
+                            0
+                          ],
+                          "layout": "none"
+                        },
+                        {
+                          "type": "frame",
+                          "id": "t0EEw",
+                          "x": 0,
+                          "y": 0,
+                          "name": "overlayC3",
+                          "width": 340,
+                          "height": 340,
+                          "layout": "none",
+                          "children": [
+                            {
+                              "type": "rectangle",
+                              "id": "AUH5M",
+                              "x": 24,
+                              "y": 0,
+                              "name": "topC",
+                              "fill": "#CCD3DB",
+                              "width": 292,
+                              "height": 102,
+                              "stroke": {
+                                "thickness": 1,
+                                "fill": "#AEB5BE"
+                              }
+                            },
+                            {
+                              "type": "rectangle",
+                              "cornerRadius": [
+                                100,
+                                100,
+                                0,
+                                0
+                              ],
+                              "id": "Sdcrn",
+                              "x": 0,
+                              "y": 78,
+                              "name": "bottomPanelC",
+                              "enabled": false,
+                              "fill": "#E9EEF4",
+                              "width": 340,
+                              "height": 170,
+                              "stroke": {
+                                "thickness": 1,
+                                "fill": "#C8C8C8"
+                              }
+                            },
+                            {
+                              "type": "text",
+                              "id": "hEdFi",
+                              "x": 86,
+                              "y": 10,
+                              "name": "headlineC",
+                              "fill": "#111111",
+                              "textGrowth": "fixed-width",
+                              "width": 170,
+                              "content": "23 SPRING\nCOLLECTION",
+                              "lineHeight": 1.08,
+                              "textAlign": "center",
+                              "fontFamily": "Pretendard Variable",
+                              "fontSize": 23,
+                              "fontWeight": "700"
+                            },
+                            {
+                              "type": "text",
+                              "id": "DNakY",
+                              "x": 123,
+                              "y": 68,
+                              "name": "subC",
+                              "fill": "#3D3D3D",
+                              "content": "단 2일간의 혜택",
+                              "fontFamily": "Pretendard Variable",
+                              "fontSize": 16,
+                              "fontWeight": "normal"
+                            },
+                            {
+                              "type": "text",
+                              "id": "oTGVG",
+                              "x": 319,
+                              "y": 128,
+                              "name": "brandRightC",
+                              "rotation": 90,
+                              "fill": "#5A5A5A",
+                              "content": "MAISON KITSUNE",
+                              "fontFamily": "Pretendard Variable",
+                              "fontSize": 10,
+                              "fontWeight": "500",
+                              "letterSpacing": 0.6
+                            },
+                            {
+                              "type": "text",
+                              "id": "DO5ii",
+                              "x": 12,
+                              "y": 154,
+                              "name": "brandTopC",
+                              "rotation": -90,
+                              "fill": "#5A5A5A",
+                              "content": "SSF SHOP",
+                              "fontFamily": "Pretendard Variable",
+                              "fontSize": 12,
+                              "fontWeight": "500",
+                              "letterSpacing": 0.4
+                            },
+                            {
+                              "type": "rectangle",
+                              "id": "GNh4Q",
+                              "x": 24,
+                              "y": 0,
+                              "name": "sideLineL",
+                              "fill": "#AEB5BE",
+                              "width": 1,
+                              "height": 340
+                            },
+                            {
+                              "type": "rectangle",
+                              "id": "Zu81o",
+                              "x": 315,
+                              "y": 0,
+                              "name": "sideLineR",
+                              "fill": "#AEB5BE",
+                              "width": 1,
+                              "height": 340
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "we7ZR",
+                  "name": "col4",
+                  "width": 340,
+                  "layout": "vertical",
+                  "gap": 8,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "4DPXc",
+                      "name": "lbl4",
+                      "fill": "#999999",
+                      "content": "type.3_이미지삽입형_2",
+                      "fontFamily": "Pretendard Variable",
+                      "fontSize": 13,
+                      "fontWeight": "normal"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "0nqRS",
+                      "name": "type3_이미지삽입형_문구2",
+                      "metadata": {
+                        "type": "unsplash",
+                        "username": "hoianphotographer",
+                        "link": "https://unsplash.com/@hoianphotographer",
+                        "author": "Hoi An and Da Nang Photographer"
+                      },
+                      "clip": true,
+                      "width": 340,
+                      "height": 340,
+                      "fill": "#ECECEC",
+                      "stroke": {
+                        "thickness": 1,
+                        "fill": "#B7B7B7"
+                      },
+                      "layout": "none",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "7SP8M",
+                          "x": 24,
+                          "y": 102,
+                          "name": "bg_image",
+                          "metadata": {
+                            "type": "unsplash",
+                            "username": "rizkysabriansyah",
+                            "link": "https://unsplash.com/@rizkysabriansyah",
+                            "author": "Rizky Sabriansyah"
+                          },
+                          "width": 292,
+                          "height": 238,
+                          "fill": {
+                            "type": "image",
+                            "enabled": true,
+                            "url": "https://images.unsplash.com/photo-1629922947991-816d77502ce9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4NDM0ODN8MHwxfHJhbmRvbXx8fHx8fHx8fDE3NzExMzM3OTZ8&ixlib=rb-4.1.0&q=80&w=1080",
+                            "mode": "fill"
+                          },
+                          "layout": "none"
+                        },
+                        {
+                          "type": "frame",
+                          "id": "wVZsh",
+                          "x": 0,
+                          "y": 0,
+                          "name": "overlayC4",
+                          "width": 340,
+                          "height": 340,
+                          "layout": "none",
+                          "children": [
+                            {
+                              "type": "rectangle",
+                              "id": "HodOr",
+                              "x": 24,
+                              "y": 0,
+                              "name": "topC",
+                              "fill": "#ECECEC",
+                              "width": 292,
+                              "height": 102,
+                              "stroke": {
+                                "thickness": 1,
+                                "fill": "#BFBFBF"
+                              }
+                            },
+                            {
+                              "type": "rectangle",
+                              "id": "rrocl",
+                              "x": 0,
+                              "y": 78,
+                              "name": "bottomPanelC",
+                              "enabled": false,
+                              "fill": "#F2F2F2",
+                              "width": 340,
+                              "height": 170,
+                              "stroke": {
+                                "thickness": 1,
+                                "fill": "#C8C8C8"
+                              }
+                            },
+                            {
+                              "type": "text",
+                              "id": "jDUq1",
+                              "x": 86,
+                              "y": 10,
+                              "name": "headlineC",
+                              "fill": "#111111",
+                              "textGrowth": "fixed-width",
+                              "width": 170,
+                              "content": "23 SPRING\nCOLLECTION",
+                              "lineHeight": 1.08,
+                              "textAlign": "center",
+                              "fontFamily": "Pretendard Variable",
+                              "fontSize": 23,
+                              "fontWeight": "700"
+                            },
+                            {
+                              "type": "text",
+                              "id": "Gqf0F",
+                              "x": 123,
+                              "y": 68,
+                              "name": "subC",
+                              "fill": "#3D3D3D",
+                              "content": "단 2일간의 혜택",
+                              "fontFamily": "Pretendard Variable",
+                              "fontSize": 16,
+                              "fontWeight": "normal"
+                            },
+                            {
+                              "type": "text",
+                              "id": "efvOi",
+                              "x": 319,
+                              "y": 128,
+                              "name": "brandRightC",
+                              "rotation": 90,
+                              "fill": "#5A5A5A",
+                              "content": "MAISON KITSUNE",
+                              "fontFamily": "Pretendard Variable",
+                              "fontSize": 10,
+                              "fontWeight": "500",
+                              "letterSpacing": 0.6
+                            },
+                            {
+                              "type": "text",
+                              "id": "JKBRC",
+                              "x": 12,
+                              "y": 154,
+                              "name": "brandTopC",
+                              "rotation": -90,
+                              "fill": "#5A5A5A",
+                              "content": "SSF SHOP",
+                              "fontFamily": "Pretendard Variable",
+                              "fontSize": 12,
+                              "fontWeight": "500",
+                              "letterSpacing": 0.4
+                            },
+                            {
+                              "type": "rectangle",
+                              "id": "miOrG",
+                              "x": 24,
+                              "y": 0,
+                              "name": "sideLineL",
+                              "fill": "#BFC5CB",
+                              "width": 1,
+                              "height": 340
+                            },
+                            {
+                              "type": "rectangle",
+                              "id": "CC3ZJ",
+                              "x": 315,
+                              "y": 0,
+                              "name": "sideLineR",
+                              "fill": "#BFC5CB",
+                              "width": 1,
+                              "height": 340
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "SmER4",
+                  "name": "col5",
+                  "width": 340,
+                  "layout": "vertical",
+                  "gap": 8,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "6NaJi",
+                      "name": "lbl5",
+                      "fill": "#999999",
+                      "content": "type.3_이미지삽입형_3",
+                      "fontFamily": "Pretendard Variable",
+                      "fontSize": 13,
+                      "fontWeight": "normal"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "k8RBn",
+                      "name": "type3_이미지삽입형_문구3",
+                      "metadata": {
+                        "type": "unsplash",
+                        "username": "yaelyanez",
+                        "link": "https://unsplash.com/@yaelyanez",
+                        "author": "Yael Yañez"
+                      },
+                      "clip": true,
+                      "width": 340,
+                      "height": 340,
+                      "fill": "#D6D1C7",
+                      "stroke": {
+                        "thickness": 1,
+                        "fill": "#B7B7B7"
+                      },
+                      "layout": "none",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "COL5k",
+                          "x": 24,
+                          "y": 102,
+                          "name": "bg_image",
+                          "metadata": {
+                            "type": "unsplash",
+                            "username": "quang_quang",
+                            "link": "https://unsplash.com/@quang_quang",
+                            "author": "Reggie B"
+                          },
+                          "width": 292,
+                          "height": 238,
+                          "fill": {
+                            "type": "image",
+                            "enabled": true,
+                            "url": "https://images.unsplash.com/photo-1709850961851-4553c3d1befc?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4NDM0ODN8MHwxfHJhbmRvbXx8fHx8fHx8fDE3NzExMzM4MTN8&ixlib=rb-4.1.0&q=80&w=1080",
+                            "mode": "fill"
+                          },
+                          "cornerRadius": [
+                            136,
+                            136,
+                            0,
+                            0
+                          ],
+                          "layout": "none"
+                        },
+                        {
+                          "type": "frame",
+                          "id": "SlfPj",
+                          "x": 0,
+                          "y": 0,
+                          "name": "overlayC5",
+                          "width": 340,
+                          "height": 340,
+                          "layout": "none",
+                          "children": [
+                            {
+                              "type": "rectangle",
+                              "id": "JWhZ6",
+                              "x": 24,
+                              "y": 0,
+                              "name": "topC",
+                              "fill": "#D6D1C7",
+                              "width": 292,
+                              "height": 102,
+                              "stroke": {
+                                "thickness": 1,
+                                "fill": "#B8B0A2"
+                              }
+                            },
+                            {
+                              "type": "rectangle",
+                              "cornerRadius": [
+                                100,
+                                100,
+                                0,
+                                0
+                              ],
+                              "id": "y6DXQ",
+                              "x": 0,
+                              "y": 78,
+                              "name": "bottomPanelC",
+                              "enabled": false,
+                              "fill": "#D8D3C9",
+                              "width": 340,
+                              "height": 170,
+                              "stroke": {
+                                "thickness": 1,
+                                "fill": "#C8C8C8"
+                              }
+                            },
+                            {
+                              "type": "text",
+                              "id": "fLTbc",
+                              "x": 63,
+                              "y": 10,
+                              "name": "headlineC",
+                              "fill": "#111111",
+                              "textGrowth": "fixed-width",
+                              "width": 214,
+                              "content": "소중한 사람을 위한\n부담없는 선물",
+                              "lineHeight": 1.08,
+                              "textAlign": "center",
+                              "fontFamily": "Pretendard Variable",
+                              "fontSize": 22,
+                              "fontWeight": "700"
+                            },
+                            {
+                              "type": "text",
+                              "id": "c2iwx",
+                              "x": 123,
+                              "y": 66,
+                              "name": "subC",
+                              "fill": "#3D3D3D",
+                              "content": "단 2일간의 혜택",
+                              "fontFamily": "Pretendard Variable",
+                              "fontSize": 16,
+                              "fontWeight": "normal"
+                            },
+                            {
+                              "type": "text",
+                              "id": "UuiAM",
+                              "x": 319,
+                              "y": 128,
+                              "name": "brandRightC",
+                              "rotation": 90,
+                              "fill": "#5A5A5A",
+                              "content": "MAISON KITSUNE",
+                              "fontFamily": "Pretendard Variable",
+                              "fontSize": 10,
+                              "fontWeight": "500",
+                              "letterSpacing": 0.6
+                            },
+                            {
+                              "type": "text",
+                              "id": "nlMon",
+                              "x": 12,
+                              "y": 154,
+                              "name": "brandTopC",
+                              "rotation": -90,
+                              "fill": "#5A5A5A",
+                              "content": "SSF SHOP",
+                              "fontFamily": "Pretendard Variable",
+                              "fontSize": 12,
+                              "fontWeight": "500",
+                              "letterSpacing": 0.4
+                            },
+                            {
+                              "type": "rectangle",
+                              "id": "K7Ip7",
+                              "x": 24,
+                              "y": 0,
+                              "name": "sideLineL",
+                              "fill": "#B8B0A2",
+                              "width": 1,
+                              "height": 340
+                            },
+                            {
+                              "type": "rectangle",
+                              "id": "wMCFI",
+                              "x": 315,
+                              "y": 0,
+                              "name": "sideLineR",
+                              "fill": "#B8B0A2",
+                              "width": 1,
+                              "height": 340
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "0hmYq",
+          "name": "4. 제품 컬렉션형",
+          "width": "fill_container",
+          "layout": "vertical",
+          "gap": 16,
+          "children": [
+            {
+              "type": "text",
+              "id": "KPUZn",
+              "name": "sec4title",
+              "fill": "#FFFFFF",
+              "content": "4. 제품 컬렉션형",
+              "fontFamily": "Pretendard Variable",
+              "fontSize": 34,
+              "fontWeight": "700"
+            },
+            {
+              "type": "frame",
+              "id": "44vja",
+              "name": "row4",
+              "width": "fill_container",
+              "gap": 20,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "4M8MA",
+                  "name": "type1_상품형_collection",
+                  "clip": true,
+                  "width": 340,
+                  "height": 340,
+                  "fill": "#EDEDED",
+                  "stroke": {
+                    "thickness": 1,
+                    "fill": "#1C1C1C"
+                  },
+                  "layout": "none",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "x4Vvx",
+                      "x": 0,
+                      "y": 0,
+                      "name": "hero",
+                      "clip": true,
+                      "width": 340,
+                      "height": 228,
+                      "layout": "none",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "e9v1d",
+                          "x": 148,
+                          "y": 0,
+                          "name": "heroImage",
+                          "width": 192,
+                          "height": 228,
+                          "fill": {
+                            "type": "image",
+                            "enabled": true,
+                            "url": "https://images.unsplash.com/photo-1696242640559-69be63129440?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4NDM0ODN8MHwxfHJhbmRvbXx8fHx8fHx8fDE3NzExMzM4MTR8&ixlib=rb-4.1.0&q=80&w=1080",
+                            "mode": "fill"
+                          },
+                          "layout": "none"
+                        },
+                        {
+                          "type": "text",
+                          "id": "ZEc14",
+                          "x": 20,
+                          "y": 22,
+                          "name": "brand",
+                          "fill": "#B8B8B8",
+                          "content": "SSF SHOP",
+                          "fontFamily": "Pretendard Variable",
+                          "fontSize": 15,
+                          "fontWeight": "500"
+                        },
+                        {
+                          "type": "text",
+                          "id": "w4wU7",
+                          "x": 20,
+                          "y": 48,
+                          "name": "headline",
+                          "fill": "#111111",
+                          "textGrowth": "fixed-width",
+                          "width": 170,
+                          "content": "미리 만나는 여름\n썸머 에센셜 아이템",
+                          "lineHeight": 1.1,
+                          "fontFamily": "Pretendard Variable",
+                          "fontSize": 22,
+                          "fontWeight": "700"
+                        },
+                        {
+                          "type": "text",
+                          "id": "ft4DK",
+                          "x": 20,
+                          "y": 104,
+                          "name": "sub",
+                          "fill": "#2B2B2B",
+                          "content": "단 2일간의 혜택",
+                          "fontFamily": "Pretendard Variable",
+                          "fontSize": 15,
+                          "fontWeight": "500"
+                        },
+                        {
+                          "type": "text",
+                          "id": "ktK9T",
+                          "x": 18,
+                          "y": 154,
+                          "name": "promoNum",
+                          "fill": "#111111",
+                          "content": "30",
+                          "lineHeight": 0.9,
+                          "fontFamily": "Pretendard Variable",
+                          "fontSize": 66,
+                          "fontWeight": "800"
+                        },
+                        {
+                          "type": "rectangle",
+                          "id": "qrXR3",
+                          "x": 93,
+                          "y": 165,
+                          "name": "uptoBg",
+                          "fill": "#111111",
+                          "width": 48,
+                          "height": 18
+                        },
+                        {
+                          "type": "text",
+                          "id": "l1Tfq",
+                          "x": 98,
+                          "y": 168,
+                          "name": "upto",
+                          "fill": "#FFFFFF",
+                          "content": "UP TO",
+                          "fontFamily": "Pretendard Variable",
+                          "fontSize": 11,
+                          "fontWeight": "700"
+                        },
+                        {
+                          "type": "text",
+                          "id": "uHhpD",
+                          "x": 97,
+                          "y": 182,
+                          "name": "promoPct",
+                          "fill": "#111111",
+                          "content": "%",
+                          "lineHeight": 0.9,
+                          "fontFamily": "Pretendard Variable",
+                          "fontSize": 50,
+                          "fontWeight": "800"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "WGifO",
+                      "x": 0,
+                      "y": 228,
+                      "name": "thumbs",
+                      "width": 340,
+                      "height": 112,
+                      "layout": "none",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "x0GE2",
+                          "x": 0,
+                          "y": 0,
+                          "name": "thumbCell1",
+                          "clip": true,
+                          "width": 113,
+                          "height": 112,
+                          "fill": "#DCDCDC",
+                          "layout": "none",
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "0FyE0",
+                              "x": 6,
+                              "y": 6,
+                              "name": "thumb1",
+                              "width": 101,
+                              "height": 100,
+                              "fill": {
+                                "type": "image",
+                                "enabled": true,
+                                "url": "https://images.unsplash.com/photo-1687405182278-baca4ba93c5b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4NDM0ODN8MHwxfHJhbmRvbXx8fHx8fHx8fDE3NzExMzM1MzZ8&ixlib=rb-4.1.0&q=80&w=1080",
+                                "mode": "fill"
+                              },
+                              "layout": "none"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "cj0Yj",
+                          "x": 113,
+                          "y": 0,
+                          "name": "thumbCell2",
+                          "clip": true,
+                          "width": 114,
+                          "height": 112,
+                          "fill": "#DCDCDC",
+                          "layout": "none",
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "RQaVm",
+                              "x": 6,
+                              "y": 6,
+                              "name": "thumb2",
+                              "width": 102,
+                              "height": 100,
+                              "fill": {
+                                "type": "image",
+                                "enabled": true,
+                                "url": "https://images.unsplash.com/photo-1666060519824-9bead4a63198?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4NDM0ODN8MHwxfHJhbmRvbXx8fHx8fHx8fDE3NzExMzM1Mzd8&ixlib=rb-4.1.0&q=80&w=1080",
+                                "mode": "fill"
+                              },
+                              "layout": "none"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "81jVT",
+                          "x": 227,
+                          "y": 0,
+                          "name": "thumbCell3",
+                          "clip": true,
+                          "width": 113,
+                          "height": 112,
+                          "fill": "#DCDCDC",
+                          "layout": "none",
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "arPzj",
+                              "x": 6,
+                              "y": 6,
+                              "name": "thumb3",
+                              "width": 101,
+                              "height": 100,
+                              "fill": {
+                                "type": "image",
+                                "enabled": true,
+                                "url": "https://images.unsplash.com/photo-1593030761757-71fae45fa0e7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4NDM0ODN8MHwxfHJhbmRvbXx8fHx8fHx8fDE3NzExMzM1Mzd8&ixlib=rb-4.1.0&q=80&w=1080",
+                                "mode": "fill"
+                              },
+                              "layout": "none"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "rectangle",
+                          "id": "KTVmH",
+                          "x": 112,
+                          "y": 0,
+                          "name": "sep1a",
+                          "fill": "#FFFFFF",
+                          "width": 2,
+                          "height": 112
+                        },
+                        {
+                          "type": "rectangle",
+                          "id": "lXHMt",
+                          "x": 226,
+                          "y": 0,
+                          "name": "sep1b",
+                          "fill": "#FFFFFF",
+                          "width": 2,
+                          "height": 112
+                        }
+                      ]
+                    },
+                    {
+                      "type": "rectangle",
+                      "id": "hM5ck",
+                      "x": 0,
+                      "y": 226,
+                      "name": "div1",
+                      "fill": "#FFFFFF",
+                      "width": 340,
+                      "height": 2
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "EFsFF",
+                  "name": "type2_화보형_collection",
+                  "clip": true,
+                  "width": 340,
+                  "height": 340,
+                  "fill": "#D4D8DF",
+                  "stroke": {
+                    "thickness": 1,
+                    "fill": "#1C1C1C"
+                  },
+                  "layout": "none",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "DcY38",
+                      "x": 0,
+                      "y": 0,
+                      "name": "hero",
+                      "clip": true,
+                      "width": 340,
+                      "height": 228,
+                      "layout": "none",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "23whX",
+                          "x": 0,
+                          "y": 0,
+                          "name": "heroImage",
+                          "width": 340,
+                          "height": 228,
+                          "fill": {
+                            "type": "image",
+                            "enabled": true,
+                            "url": "https://images.unsplash.com/photo-1702017798162-7ba829b0a20f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4NDM0ODN8MHwxfHJhbmRvbXx8fHx8fHx8fDE3NzExMzM4MTR8&ixlib=rb-4.1.0&q=80&w=1080",
+                            "mode": "fill"
+                          },
+                          "layout": "none"
+                        },
+                        {
+                          "type": "rectangle",
+                          "id": "L8zzo",
+                          "x": 0,
+                          "y": 0,
+                          "name": "shade",
+                          "fill": "#00000033",
+                          "width": 340,
+                          "height": 228
+                        },
+                        {
+                          "type": "text",
+                          "id": "HhpJl",
+                          "x": 20,
+                          "y": 22,
+                          "name": "brand",
+                          "fill": "#E4E4E4",
+                          "content": "SSF SHOP",
+                          "fontFamily": "Pretendard Variable",
+                          "fontSize": 15,
+                          "fontWeight": "500"
+                        },
+                        {
+                          "type": "text",
+                          "id": "yg11y",
+                          "x": 20,
+                          "y": 48,
+                          "name": "headline",
+                          "fill": "#FFFFFF",
+                          "textGrowth": "fixed-width",
+                          "width": 170,
+                          "content": "미리 만나는 여름\n썸머 에센셜 아이템",
+                          "lineHeight": 1.1,
+                          "fontFamily": "Pretendard Variable",
+                          "fontSize": 22,
+                          "fontWeight": "700"
+                        },
+                        {
+                          "type": "text",
+                          "id": "0x57j",
+                          "x": 20,
+                          "y": 104,
+                          "name": "sub",
+                          "fill": "#F3F3F3",
+                          "content": "단 2일간의 혜택",
+                          "fontFamily": "Pretendard Variable",
+                          "fontSize": 15,
+                          "fontWeight": "500"
+                        },
+                        {
+                          "type": "text",
+                          "id": "aBfFn",
+                          "x": 18,
+                          "y": 154,
+                          "name": "promoNum",
+                          "fill": "#FFFFFF",
+                          "content": "30",
+                          "lineHeight": 0.9,
+                          "fontFamily": "Pretendard Variable",
+                          "fontSize": 66,
+                          "fontWeight": "800"
+                        },
+                        {
+                          "type": "rectangle",
+                          "id": "oHyju",
+                          "x": 93,
+                          "y": 165,
+                          "name": "uptoBg",
+                          "fill": "#FFFFFF",
+                          "width": 48,
+                          "height": 18
+                        },
+                        {
+                          "type": "text",
+                          "id": "PukhN",
+                          "x": 98,
+                          "y": 168,
+                          "name": "upto",
+                          "fill": "#111111",
+                          "content": "UP TO",
+                          "fontFamily": "Pretendard Variable",
+                          "fontSize": 11,
+                          "fontWeight": "700"
+                        },
+                        {
+                          "type": "text",
+                          "id": "AofTk",
+                          "x": 97,
+                          "y": 182,
+                          "name": "promoPct",
+                          "fill": "#FFFFFF",
+                          "content": "%",
+                          "lineHeight": 0.9,
+                          "fontFamily": "Pretendard Variable",
+                          "fontSize": 50,
+                          "fontWeight": "800"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "9A2BJ",
+                      "x": 0,
+                      "y": 228,
+                      "name": "thumbs",
+                      "width": 340,
+                      "height": 112,
+                      "layout": "none",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "ELOGV",
+                          "x": 0,
+                          "y": 0,
+                          "name": "thumbCell1",
+                          "clip": true,
+                          "width": 113,
+                          "height": 112,
+                          "fill": "#DCDCDC",
+                          "layout": "none",
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "ndYCy",
+                              "x": 6,
+                              "y": 6,
+                              "name": "thumb1",
+                              "width": 101,
+                              "height": 100,
+                              "fill": {
+                                "type": "image",
+                                "enabled": true,
+                                "url": "https://images.unsplash.com/photo-1687405182278-baca4ba93c5b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4NDM0ODN8MHwxfHJhbmRvbXx8fHx8fHx8fDE3NzExMzM1MzZ8&ixlib=rb-4.1.0&q=80&w=1080",
+                                "mode": "fill"
+                              },
+                              "layout": "none"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "86uoe",
+                          "x": 113,
+                          "y": 0,
+                          "name": "thumbCell2",
+                          "clip": true,
+                          "width": 114,
+                          "height": 112,
+                          "fill": "#DCDCDC",
+                          "layout": "none",
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "2xKdE",
+                              "x": 6,
+                              "y": 6,
+                              "name": "thumb2",
+                              "width": 102,
+                              "height": 100,
+                              "fill": {
+                                "type": "image",
+                                "enabled": true,
+                                "url": "https://images.unsplash.com/photo-1666060519824-9bead4a63198?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4NDM0ODN8MHwxfHJhbmRvbXx8fHx8fHx8fDE3NzExMzM1Mzd8&ixlib=rb-4.1.0&q=80&w=1080",
+                                "mode": "fill"
+                              },
+                              "layout": "none"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "KqUpW",
+                          "x": 227,
+                          "y": 0,
+                          "name": "thumbCell3",
+                          "clip": true,
+                          "width": 113,
+                          "height": 112,
+                          "fill": "#DCDCDC",
+                          "layout": "none",
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "mJFIe",
+                              "x": 6,
+                              "y": 6,
+                              "name": "thumb3",
+                              "width": 101,
+                              "height": 100,
+                              "fill": {
+                                "type": "image",
+                                "enabled": true,
+                                "url": "https://images.unsplash.com/photo-1593030761757-71fae45fa0e7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4NDM0ODN8MHwxfHJhbmRvbXx8fHx8fHx8fDE3NzExMzM1Mzd8&ixlib=rb-4.1.0&q=80&w=1080",
+                                "mode": "fill"
+                              },
+                              "layout": "none"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "rectangle",
+                          "id": "yHAQO",
+                          "x": 112,
+                          "y": 0,
+                          "name": "sep2a",
+                          "fill": "#FFFFFF",
+                          "width": 2,
+                          "height": 112
+                        },
+                        {
+                          "type": "rectangle",
+                          "id": "YWCUH",
+                          "x": 226,
+                          "y": 0,
+                          "name": "sep2b",
+                          "fill": "#FFFFFF",
+                          "width": 2,
+                          "height": 112
+                        }
+                      ]
+                    },
+                    {
+                      "type": "rectangle",
+                      "id": "pMZD2",
+                      "x": 0,
+                      "y": 226,
+                      "name": "div2",
+                      "fill": "#FFFFFF",
+                      "width": 340,
+                      "height": 2
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "rwmDy",
+                  "name": "type3_이미지삽입형_collection",
+                  "clip": true,
+                  "width": 340,
+                  "height": 340,
+                  "fill": "#EEF2F8",
+                  "stroke": {
+                    "thickness": 1,
+                    "fill": "#1C1C1C"
+                  },
+                  "layout": "none",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "r87Vx",
+                      "x": 0,
+                      "y": 0,
+                      "name": "hero",
+                      "clip": true,
+                      "width": 340,
+                      "height": 228,
+                      "layout": "none",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "GPJTF",
+                          "x": 150,
+                          "y": 0,
+                          "name": "heroImage",
+                          "width": 190,
+                          "height": 228,
+                          "fill": {
+                            "type": "image",
+                            "enabled": true,
+                            "url": "https://images.unsplash.com/photo-1765930863446-7ec401d9748d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4NDM0ODN8MHwxfHJhbmRvbXx8fHx8fHx8fDE3NzExMzM4MTV8&ixlib=rb-4.1.0&q=80&w=1080",
+                            "mode": "fill"
+                          },
+                          "layout": "none"
+                        },
+                        {
+                          "type": "text",
+                          "id": "RuX9c",
+                          "x": 20,
+                          "y": 22,
+                          "name": "brand",
+                          "fill": "#B8B8B8",
+                          "content": "SSF SHOP",
+                          "fontFamily": "Pretendard Variable",
+                          "fontSize": 15,
+                          "fontWeight": "500"
+                        },
+                        {
+                          "type": "text",
+                          "id": "iWGja",
+                          "x": 20,
+                          "y": 48,
+                          "name": "headline",
+                          "fill": "#111111",
+                          "textGrowth": "fixed-width",
+                          "width": 170,
+                          "content": "미리 만나는 여름\n썸머 에센셜 아이템",
+                          "lineHeight": 1.1,
+                          "fontFamily": "Pretendard Variable",
+                          "fontSize": 22,
+                          "fontWeight": "700"
+                        },
+                        {
+                          "type": "text",
+                          "id": "pwCqJ",
+                          "x": 20,
+                          "y": 104,
+                          "name": "sub",
+                          "fill": "#2B2B2B",
+                          "content": "단 2일간의 혜택",
+                          "fontFamily": "Pretendard Variable",
+                          "fontSize": 15,
+                          "fontWeight": "500"
+                        },
+                        {
+                          "type": "text",
+                          "id": "zKtIb",
+                          "x": 20,
+                          "y": 150,
+                          "name": "oldPrice",
+                          "fill": "#8B8B8B",
+                          "content": "199,900원",
+                          "fontFamily": "Pretendard Variable",
+                          "fontSize": 16,
+                          "fontWeight": "500"
+                        },
+                        {
+                          "type": "text",
+                          "id": "I0ujQ",
+                          "x": 20,
+                          "y": 170,
+                          "name": "newPrice",
+                          "fill": "#111111",
+                          "content": "79,000원",
+                          "lineHeight": 0.9,
+                          "fontFamily": "Pretendard Variable",
+                          "fontSize": 46,
+                          "fontWeight": "800"
+                        },
+                        {
+                          "type": "rectangle",
+                          "id": "SOIoG",
+                          "x": 20,
+                          "y": 160,
+                          "name": "oldPriceLine",
+                          "fill": "#8B8B8B",
+                          "width": 76,
+                          "height": 2
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "WMIQm",
+                      "x": 0,
+                      "y": 228,
+                      "name": "thumbs",
+                      "width": 340,
+                      "height": 112,
+                      "layout": "none",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "MXFLE",
+                          "x": 0,
+                          "y": 0,
+                          "name": "thumbCell1",
+                          "clip": true,
+                          "width": 113,
+                          "height": 112,
+                          "fill": "#DCDCDC",
+                          "layout": "none",
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "Lju7Q",
+                              "x": 6,
+                              "y": 6,
+                              "name": "thumb1",
+                              "width": 101,
+                              "height": 100,
+                              "fill": {
+                                "type": "image",
+                                "enabled": true,
+                                "url": "https://images.unsplash.com/photo-1687405182278-baca4ba93c5b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4NDM0ODN8MHwxfHJhbmRvbXx8fHx8fHx8fDE3NzExMzM1MzZ8&ixlib=rb-4.1.0&q=80&w=1080",
+                                "mode": "fill"
+                              },
+                              "layout": "none"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "t9DGB",
+                          "x": 113,
+                          "y": 0,
+                          "name": "thumbCell2",
+                          "clip": true,
+                          "width": 114,
+                          "height": 112,
+                          "fill": "#DCDCDC",
+                          "layout": "none",
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "CJgka",
+                              "x": 6,
+                              "y": 6,
+                              "name": "thumb2",
+                              "width": 102,
+                              "height": 100,
+                              "fill": {
+                                "type": "image",
+                                "enabled": true,
+                                "url": "https://images.unsplash.com/photo-1666060519824-9bead4a63198?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4NDM0ODN8MHwxfHJhbmRvbXx8fHx8fHx8fDE3NzExMzM1Mzd8&ixlib=rb-4.1.0&q=80&w=1080",
+                                "mode": "fill"
+                              },
+                              "layout": "none"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "CdF5P",
+                          "x": 227,
+                          "y": 0,
+                          "name": "thumbCell3",
+                          "clip": true,
+                          "width": 113,
+                          "height": 112,
+                          "fill": "#DCDCDC",
+                          "layout": "none",
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "qxw0h",
+                              "x": 6,
+                              "y": 6,
+                              "name": "thumb3",
+                              "width": 101,
+                              "height": 100,
+                              "fill": {
+                                "type": "image",
+                                "enabled": true,
+                                "url": "https://images.unsplash.com/photo-1593030761757-71fae45fa0e7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4NDM0ODN8MHwxfHJhbmRvbXx8fHx8fHx8fDE3NzExMzM1Mzd8&ixlib=rb-4.1.0&q=80&w=1080",
+                                "mode": "fill"
+                              },
+                              "layout": "none"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "rectangle",
+                          "id": "2VRIh",
+                          "x": 112,
+                          "y": 0,
+                          "name": "sep3a",
+                          "fill": "#FFFFFF",
+                          "width": 2,
+                          "height": 112
+                        },
+                        {
+                          "type": "rectangle",
+                          "id": "PAw7K",
+                          "x": 226,
+                          "y": 0,
+                          "name": "sep3b",
+                          "fill": "#FFFFFF",
+                          "width": 2,
+                          "height": 112
+                        }
+                      ]
+                    },
+                    {
+                      "type": "rectangle",
+                      "id": "gfRwH",
+                      "x": 0,
+                      "y": 226,
+                      "name": "div3",
+                      "fill": "#FFFFFF",
+                      "width": 340,
+                      "height": 2
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "frame",
+      "id": "L7gCG",
+      "x": 1960,
+      "y": 0,
+      "name": "Design System Lite",
+      "width": 560,
+      "height": 1500,
+      "fill": "#111318",
+      "layout": "vertical",
+      "gap": 16,
+      "padding": 24,
+      "children": [
+        {
+          "type": "text",
+          "id": "U25BU",
+          "name": "t1",
+          "fill": "#FFFFFF",
+          "textGrowth": "fixed-width-height",
+          "width": "fill_container",
+          "height": 34,
+          "content": "Samsung Fashion Banner - Design System",
+          "fontFamily": "Pretendard Variable",
+          "fontSize": 28,
+          "fontWeight": "700"
+        },
+        {
+          "type": "text",
+          "id": "tscP1",
+          "name": "t2",
+          "fill": "#B8BEC9",
+          "textGrowth": "fixed-width-height",
+          "width": "fill_container",
+          "height": 22,
+          "content": "v0.1 / Simple guide from attached references",
+          "fontFamily": "Pretendard Variable",
+          "fontSize": 14,
+          "fontWeight": "500"
+        },
+        {
+          "type": "frame",
+          "id": "OaixC",
+          "name": "Typography",
+          "width": "fill_container",
+          "height": 250,
+          "fill": "#1B1E24",
+          "cornerRadius": 12,
+          "layout": "vertical",
+          "gap": 10,
+          "padding": 16,
+          "children": [
+            {
+              "type": "text",
+              "id": "k5HO3",
+              "name": "typTitle",
+              "fill": "#FFFFFF",
+              "textGrowth": "fixed-width-height",
+              "width": "fill_container",
+              "height": 26,
+              "content": "1) Typography",
+              "fontFamily": "Pretendard Variable",
+              "fontSize": 20,
+              "fontWeight": "700"
+            },
+            {
+              "type": "text",
+              "id": "rQt7r",
+              "name": "typBody1",
+              "fill": "#E8ECF3",
+              "textGrowth": "fixed-width-height",
+              "width": "fill_container",
+              "height": 22,
+              "content": "- Primary Font: Pretendard",
+              "fontFamily": "Pretendard Variable",
+              "fontSize": 16,
+              "fontWeight": "600"
+            },
+            {
+              "type": "text",
+              "id": "OV9k9",
+              "name": "typBody2",
+              "fill": "#D5DAE3",
+              "textGrowth": "fixed-width-height",
+              "width": "fill_container",
+              "height": 22,
+              "content": "- KR/EN 모두 SUIT 계열 무드 유지",
+              "fontFamily": "Pretendard Variable",
+              "fontSize": 15,
+              "fontWeight": "500"
+            },
+            {
+              "type": "text",
+              "id": "ncGQU",
+              "name": "typBody3",
+              "fill": "#D5DAE3",
+              "textGrowth": "fixed-width-height",
+              "width": "fill_container",
+              "height": 22,
+              "content": "- 권장 계층: 52/34/24/18/14",
+              "fontFamily": "Pretendard Variable",
+              "fontSize": 15,
+              "fontWeight": "500"
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "1TNHH",
+          "name": "Color",
+          "width": "fill_container",
+          "height": 430,
+          "fill": "#1B1E24",
+          "cornerRadius": 12,
+          "layout": "vertical",
+          "gap": 10,
+          "padding": 16,
+          "children": [
+            {
+              "type": "text",
+              "id": "CjsTj",
+              "name": "colorTitle",
+              "fill": "#FFFFFF",
+              "textGrowth": "fixed-width-height",
+              "width": "fill_container",
+              "height": 26,
+              "content": "2) Color",
+              "fontFamily": "Pretendard Variable",
+              "fontSize": 20,
+              "fontWeight": "700"
+            },
+            {
+              "type": "text",
+              "id": "rQR1r",
+              "name": "colorSub",
+              "fill": "#C8CFDB",
+              "textGrowth": "fixed-width-height",
+              "width": "fill_container",
+              "height": 20,
+              "content": "문구 강조형 BG 3종",
+              "fontFamily": "Pretendard Variable",
+              "fontSize": 14,
+              "fontWeight": "600"
+            },
+            {
+              "type": "frame",
+              "id": "TUE8I",
+              "name": "s1",
+              "width": "fill_container",
+              "height": 42,
+              "fill": "#EDEDED",
+              "cornerRadius": 8,
+              "padding": [
+                0,
+                12
+              ],
+              "justifyContent": "space_between",
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "9yyoO",
+                  "name": "s1t",
+                  "fill": "#111111",
+                  "textGrowth": "fixed-width-height",
+                  "width": 200,
+                  "height": 18,
+                  "content": "Neutral Gray",
+                  "fontFamily": "Pretendard Variable",
+                  "fontSize": 13,
+                  "fontWeight": "600"
+                },
+                {
+                  "type": "text",
+                  "id": "iZohb",
+                  "name": "s1h",
+                  "fill": "#111111",
+                  "textGrowth": "fixed-width-height",
+                  "width": 90,
+                  "height": 18,
+                  "content": "#EDEDED",
+                  "fontFamily": "Pretendard Variable",
+                  "fontSize": 13,
+                  "fontWeight": "700"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "3wqbO",
+              "name": "s2",
+              "width": "fill_container",
+              "height": 42,
+              "fill": "#CFDAE0",
+              "cornerRadius": 8,
+              "padding": [
+                0,
+                12
+              ],
+              "justifyContent": "space_between",
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "JMZ03",
+                  "name": "s2t",
+                  "fill": "#111111",
+                  "textGrowth": "fixed-width-height",
+                  "width": 220,
+                  "height": 18,
+                  "content": "Cool Blue Gray",
+                  "fontFamily": "Pretendard Variable",
+                  "fontSize": 13,
+                  "fontWeight": "600"
+                },
+                {
+                  "type": "text",
+                  "id": "8DsTu",
+                  "name": "s2h",
+                  "fill": "#111111",
+                  "textGrowth": "fixed-width-height",
+                  "width": 90,
+                  "height": 18,
+                  "content": "#CFDAE0",
+                  "fontFamily": "Pretendard Variable",
+                  "fontSize": 13,
+                  "fontWeight": "700"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "JhlmY",
+              "name": "s3",
+              "width": "fill_container",
+              "height": 42,
+              "fill": "#DED5C8",
+              "cornerRadius": 8,
+              "padding": [
+                0,
+                12
+              ],
+              "justifyContent": "space_between",
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "hrPvv",
+                  "name": "s3t",
+                  "fill": "#111111",
+                  "textGrowth": "fixed-width-height",
+                  "width": 220,
+                  "height": 18,
+                  "content": "Warm Beige",
+                  "fontFamily": "Pretendard Variable",
+                  "fontSize": 13,
+                  "fontWeight": "600"
+                },
+                {
+                  "type": "text",
+                  "id": "Npw9Q",
+                  "name": "s3h",
+                  "fill": "#111111",
+                  "textGrowth": "fixed-width-height",
+                  "width": 90,
+                  "height": 18,
+                  "content": "#DED5C8",
+                  "fontFamily": "Pretendard Variable",
+                  "fontSize": 13,
+                  "fontWeight": "700"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "id": "3NAs0",
+              "name": "accentNote",
+              "fill": "#C8CFDB",
+              "textGrowth": "fixed-width-height",
+              "width": "fill_container",
+              "height": 20,
+              "content": "포인트 컬러는 상품 이미지 기반으로 3종 이내 사용",
+              "fontFamily": "Pretendard Variable",
+              "fontSize": 13,
+              "fontWeight": "500"
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "RTWJe",
+          "name": "Rules",
+          "width": "fill_container",
+          "height": 650,
+          "fill": "#1B1E24",
+          "cornerRadius": 12,
+          "layout": "vertical",
+          "gap": 8,
+          "padding": 16,
+          "children": [
+            {
+              "type": "text",
+              "id": "pGy8O",
+              "name": "ruleTitle",
+              "fill": "#FFFFFF",
+              "textGrowth": "fixed-width-height",
+              "width": "fill_container",
+              "height": 26,
+              "content": "3) Usage Rules",
+              "fontFamily": "Pretendard Variable",
+              "fontSize": 20,
+              "fontWeight": "700"
+            },
+            {
+              "type": "text",
+              "id": "wCL8X",
+              "name": "r1",
+              "fill": "#E2E7EF",
+              "textGrowth": "fixed-width-height",
+              "width": "fill_container",
+              "height": 22,
+              "content": "- 이미지: JPG/JPEG, 500KB 이하",
+              "fontFamily": "Pretendard Variable",
+              "fontSize": 15,
+              "fontWeight": "500"
+            },
+            {
+              "type": "text",
+              "id": "f75B5",
+              "name": "r2",
+              "fill": "#E2E7EF",
+              "textGrowth": "fixed-width-height",
+              "width": "fill_container",
+              "height": 22,
+              "content": "- 로고/폰트 사이즈, 자간, 행간, 여백 임의 수정 금지",
+              "fontFamily": "Pretendard Variable",
+              "fontSize": 15,
+              "fontWeight": "500"
+            },
+            {
+              "type": "text",
+              "id": "M0pSo",
+              "name": "r3",
+              "fill": "#E2E7EF",
+              "textGrowth": "fixed-width-height",
+              "width": "fill_container",
+              "height": 22,
+              "content": "- 화보 이미지형에는 포인트 컬러 적용 불가",
+              "fontFamily": "Pretendard Variable",
+              "fontSize": 15,
+              "fontWeight": "500"
+            },
+            {
+              "type": "text",
+              "id": "aiTyr",
+              "name": "r4",
+              "fill": "#FF5555",
+              "textGrowth": "fixed-width-height",
+              "width": "fill_container",
+              "height": 22,
+              "content": "- 쿠폰형은 모바일 형에만 사용",
+              "fontFamily": "Pretendard Variable",
+              "fontSize": 15,
+              "fontWeight": "600"
+            },
+            {
+              "type": "text",
+              "id": "MVMzN",
+              "name": "r5",
+              "fill": "#FF5555",
+              "textGrowth": "fixed-width-height",
+              "width": "fill_container",
+              "height": 22,
+              "content": "- 검색 결과 노출 배너는 배경 컬러 통일",
+              "fontFamily": "Pretendard Variable",
+              "fontSize": 15,
+              "fontWeight": "600"
+            },
+            {
+              "type": "text",
+              "id": "WOx0d",
+              "name": "r6",
+              "fill": "#E2E7EF",
+              "textGrowth": "fixed-width-height",
+              "width": "fill_container",
+              "height": 22,
+              "content": "- 텍스트 기본 컬러: #FFFFFF / #111111",
+              "fontFamily": "Pretendard Variable",
+              "fontSize": 15,
+              "fontWeight": "500"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fonts": [
+    {
+      "name": "Pretendard Variable",
+      "url": "PretendardVariable.woff2",
+      "weight": [
+        45,
+        930
+      ],
+      "axes": [
+        {
+          "tag": "wght",
+          "start": 45,
+          "end": 930
+        }
+      ]
+    }
+  ]
+}

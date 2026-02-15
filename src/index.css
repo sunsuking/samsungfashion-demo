@@ -1,0 +1,75 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #FF8400;
+  --color-primary-hover: #E67700;
+  --color-ssf-red: #FF0000;
+  --color-ssf-purple: #7B3FF2;
+  --color-ssf-blue: #0066FF;
+  --color-ssf-cyan: #00D9FF;
+  --color-ssf-black: #000000;
+  --color-ssf-gray: #F5F5F5;
+  --font-sans: "Pretendard Variable", Pretendard, -apple-system, BlinkMacSystemFont, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+}
+
+:root {
+  --background: #F7F7F8;
+  --foreground: #111111;
+  --card: #FFFFFF;
+  --card-foreground: #111111;
+  --sidebar: #FFFFFF;
+  --sidebar-border: #E5E7EB;
+  --muted: #F4F4F5;
+  --muted-foreground: #71717A;
+  --border: #E5E7EB;
+  --input: #E5E7EB;
+  --input-bg: #FFFFFF;
+  --ring: #FF8400;
+  --destructive: #EF4444;
+  --surface: #FFFFFF;
+  --surface-secondary: #F9FAFB;
+  --surface-hover: #F3F4F6;
+  --text-primary: #111827;
+  --text-secondary: #6B7280;
+  --text-tertiary: #9CA3AF;
+  --modified-badge: #EF6C00;
+  --highlight-pulse: rgba(255, 132, 0, 0.15);
+}
+
+body {
+  background-color: var(--background);
+  color: var(--text-primary);
+}
+
+.color-picker-wrapper .react-colorful {
+  width: 100% !important;
+  height: 150px;
+  border-radius: 8px;
+}
+
+.color-picker-wrapper .react-colorful__saturation {
+  border-radius: 8px 8px 0 0;
+}
+
+.color-picker-wrapper .react-colorful__hue {
+  height: 14px;
+  border-radius: 0 0 8px 8px;
+}
+
+.color-picker-wrapper .react-colorful__saturation-pointer,
+.color-picker-wrapper .react-colorful__hue-pointer {
+  width: 18px;
+  height: 18px;
+  border: 2px solid #fff;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.3);
+}
+
+@keyframes highlight-pulse {
+  0%, 100% { box-shadow: 0 0 0 0 var(--highlight-pulse); }
+  50% { box-shadow: 0 0 0 4px var(--highlight-pulse); }
+}
+
+.field-highlight-active {
+  animation: highlight-pulse 1.2s ease-in-out infinite;
+}
